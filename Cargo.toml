@@ -1,6 +1,6 @@
 [package]
 name = "cbf-editor"
-version = "0.2.2"
+version = "0.2.3"
 description = "Write CBF models and see them in SolidCraft or MitCAD."
 edition = "2024"
 license = "MIT"

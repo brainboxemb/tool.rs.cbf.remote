@@ -6,6 +6,10 @@ version says which CBF is inside; the
 
 ## Unreleased
 
+## 0.2.3 - 2027-01-02
+
+With CBF 0.4.0 inside.
+
 - The explorer also shows a model that is made in a block, as `with Component("Table") as model:`. It left
   those out.
 
